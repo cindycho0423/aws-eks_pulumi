@@ -1,0 +1,16 @@
+{
+  "name": "crux-v2",
+  "devDependencies": {
+    "@types/node": "^18",
+    "prettier": "^3.4.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^6.0.0",
+    "@pulumi/awsx": "^2.0.2",
+    "@pulumi/eks": "^3.8.1",
+    "@pulumi/kubernetes": "^4.24.1",
+    "@pulumi/pulumi": "^3.113.0"
+  },
+  "packageManager": "pnpm@10.12.1"
+}
